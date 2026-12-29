@@ -31,7 +31,7 @@ src/character_unlocks.lua:84 (+1 others)	dialogue	woof?	wau?
 src/character_unlocks.lua:95		he's so cool	er ist so cool
 src/character_unlocks.lua:105		slimy	schleimig
 src/character_unlocks.lua:115		say aaaaaaaa	sag mal aaaaaaah
-src/character_unlocks.lua:125		ribbit	
+src/character_unlocks.lua:125		ribbit	quak
 src/character_unlocks.lua:141		Plasticine	Knetmasse
 src/character_unlocks.lua:142		like putty in your hands\ncharacter customisation option	forme deine fantasie\ncharakter-anpassungsoptionen
 src/character_unlocks.lua:155		Wagers	Wetten
@@ -71,8 +71,8 @@ src/characters/cool_fish.lua:134	dialogue	Stay cool	Bleib cool
 src/characters/dog.lua:2		Dog	Hund
 src/characters/dog.lua:35		So Fancy	Ja Fein!
 src/characters/dog.lua:42		Stick	Stöckchen
-src/characters/frog.lua:2		Frog	
-src/characters/frog.lua:39		Shoes	
+src/characters/frog.lua:2		Frog	Frosch
+src/characters/frog.lua:39		Shoes	Schuhe
 src/characters/god.lua:11	dialogue	unworthy	unwürdig
 src/characters/god.lua:15	dialogue	fall back	rückzug
 src/characters/god.lua:34	dialogue	begone	weiche
@@ -299,8 +299,8 @@ src/endings/wizard.lua:143	dialogue	one day you will not get out	eines tages kom
 src/endings/wizard.lua:144	dialogue	you are nothing	du bist nichts
 src/endings/wizard.lua:145	dialogue	your spells suck	deine zauber sind ätzend
 src/endings/wizard.lua:146	dialogue	your hat stinks	dein hut ist hässlich
-src/entities/burnt_baby.lua:14		Burnt Baby	
-src/entities/burnt_baby.lua:22		Cleansed	
+src/entities/burnt_baby.lua:14		Burnt Baby	Verbranntes Baby
+src/entities/burnt_baby.lua:22		Cleansed	Gereinigt
 src/entities/buttons_clump.lua:154		Scoring adds points and clears all dice in the combo	Werte die Combo für ihre Punkte.\nAlle Würfel darin werden blank.
 src/entities/buttons_clump.lua:156		Select All	Alle Wählen
 src/entities/buttons_clump.lua:157		Select your dice to score them or roll them	Wähle Würfel aus um sie zu werten oder zu würfeln
@@ -331,7 +331,7 @@ src/entities/dice.lua:337		Empty\nCan't be rolled	Leer\nKann nicht geworfen werd
 src/entities/dice.lua:346		Hardy\n+1 ♥ when scored	Zäh\n+1 ♥ bei Wertung
 src/entities/dice.lua:356		Doom\n-3 ♥ when rolled	Unheil\n-3 ♥ wenn geworfen
 src/entities/dice.lua:661		CRACK	KRACK
-src/entities/dice_peek.lua:53		ingestion is good for tummy	
+src/entities/dice_peek.lua:53		ingestion is good for tummy	gut für den magen
 src/entities/dice_peek.lua:55		ingestion might hurt tummy	könnte bauchschmerzen verursachen
 src/entities/dice_peek.lua:262		Impatient	Ungeduldig
 src/entities/dice_peek.lua:262		Nudges up everytime anything is rolled.	Kippt +1 jedes Mal, wenn irgendetwas geworfen wird.
@@ -357,17 +357,17 @@ src/entities/fish_spawner.lua:215		Cool Fish Available	Cooler Fisch Verfügbar
 src/entities/god_shop.lua:69		CHOOSE	WÄHLE
 src/entities/god_shop.lua:500		reroll %d ¤	neue ware %d ¤
 src/entities/item.lua:498		Tooth ${count}/${limit}	Zahn ${count}/${limit}
-src/entities/item.lua:513		circle to use spells	
-src/entities/item.lua:513		b to use spells	
+src/entities/item.lua:513		circle to use spells	kreis um zu zaubern
+src/entities/item.lua:513		b to use spells	b um zu zaubern
 src/entities/item.lua:515		right click to use spells	rechtsklick um zu zaubern
 src/entities/item.lua:518		drag snacks over rolled dice	ziehe snacks auf geworfene würfel
 src/entities/power_ui.lua:115	ui	Use	Benutzen
 src/entities/power_ui.lua:153 (+1 others)		greed	Gier
 src/entities/power_ui.lua:161	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Power lädt sich jeden Zug wieder auf.\nWähl einen Würfel und drücke diesen Knopf um sie zu benutzen.
 src/entities/power_ui.lua:341 (+1 others)	ui	closed	geschlossen
-src/entities/rainbow_baby.lua:28		Negative Side Added	
-src/entities/rainbow_baby.lua:31		Empty Side Added	
-src/entities/rainbow_baby.lua:40		Rainbow Baby	
+src/entities/rainbow_baby.lua:28		Negative Side Added	Negative Seite hinzugefügt
+src/entities/rainbow_baby.lua:31		Empty Side Added	Leere Seite hinzugefügt
+src/entities/rainbow_baby.lua:40		Rainbow Baby	Regenbogen-Baby
 src/entities/shop.lua:83		TAB: ${total} ¥	DECKEL: ${total} ¥
 src/entities/shop.lua:108		Dice $count/$limit	Würfel $count/$limit
 src/entities/shop.lua:137		Trinkets $count/$limit	Glücksbr. $count/$limit
@@ -635,7 +635,7 @@ src/items.lua:1251		Spawn a ghost clone of this die	Erzeugt einen Geist-Klon des
 src/items.lua:1296		Cloned!	Geklont!
 src/items.lua:1301		Eye	Auge
 src/items.lua:1302		Add 1 pip to the shown side	Fügt 1 Auge der Seite hinzu
-src/items.lua:1316		not rolled?	
+src/items.lua:1316		not rolled?	nicht geworfen?
 src/items.lua:1329		Bonus Puke	Bonus-Kotze
 src/items.lua:1349		Mult Puke	Multi-Kotze
 src/items.lua:1364 (+1 others)		Mult Side Added	Multi-Seite Hinzugefügt
@@ -1110,8 +1110,8 @@ src/powers.lua:140		Nudge Up	Hoch Kippen
 src/powers.lua:141		+1 pip to the selected die	Kippt den gewählten Würfel +1 Auge.
 src/powers.lua:161		Pluck	Ausrupfen
 src/powers.lua:162		Pull an Eye off the selected die's shown side.	Reißt ein Auge aus der sichtbaren Seite des gewählten Würfels heraus.
-src/powers.lua:184		Swallow	
-src/powers.lua:185		Dice in belly score every time anything is scored. Busts make the frog puke.	
+src/powers.lua:184		Swallow	Verschlucken
+src/powers.lua:185		Dice in belly score every time anything is scored. Busts make the frog puke.	Würfel im Bauch werten bei jeder Wertung. Bei Busts werden sie ausgekotzt.
 src/powers.lua:204		Flip	Umdrehen
 src/powers.lua:205		Flip the selected die to its opposite face.	Dreht den gewählten Würfel auf die gegenüberliegende Seite.
 src/powers.lua:225		Smite	Opfergabe
@@ -1163,7 +1163,7 @@ src/special_conditions.lua:273		Straight Flush	Straight Flush
 src/special_conditions.lua:315		Triple 7	777
 src/special_conditions.lua:342		JACKPOT	JACKPOT
 src/special_conditions.lua:343		gain a gold star	du bekommst einen goldenen stern
-src/special_conditions.lua:343		gain a star	
+src/special_conditions.lua:343		gain a star	du bekommst einen stern
 src/special_conditions.lua:351		Triple 8	888
 src/special_conditions.lua:364		BLESSED 	GESEGNET
 src/special_conditions.lua:365		-1 bust	-1 BUST
@@ -1301,11 +1301,11 @@ src/states/game.lua:2793		we shall not suffer such an unholy thing	wir werden so
 src/states/game.lua:2794		thou shalt not shy from risk	du sollst nicht vor risiko scheuen
 src/states/game.lua:2795		you thought you could get away with this?	dachtest du, du kommst damit davon?
 src/states/game.lua:2796		extremely naughty	extrem ungezogen
-src/states/game.lua:2799		i warned you	
-src/states/game.lua:2800		burn	
-src/states/game.lua:2803		enough is enough	
-src/states/game.lua:2804		why is this abomination still here	
-src/states/game.lua:2805		you dare keep this alive?	
+src/states/game.lua:2799		i warned you	ich hab dich gewarnt
+src/states/game.lua:2800		burn	verbrenne
+src/states/game.lua:2803		enough is enough	es reicht
+src/states/game.lua:2804		why is this abomination still here	warum ist diese abscheulichkeit noch hier
+src/states/game.lua:2805		you dare keep this alive?	du wagst es das ding am leben zu halten?
 src/states/game.lua:2869	dialogue	no downside not allowed	kein nachteil? nicht erlaubt
 src/states/game.lua:2890	dialogue	WHAT	WAS
 src/states/game.lua:2912		refilled	aufgefüllt
@@ -1316,7 +1316,7 @@ src/states/game.lua:3070		Looks like you're cooked\n\nGive up?	Sieht so aus als 
 src/states/game.lua:3227		INSTANT WIPE	INSTANT WIPE
 src/states/game.lua:3228		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} VON ${rolled} WÜRFELN HABEN BUST GEWORFEN
 src/states/game.lua:3245		W I P E	W I P E
-src/states/game.lua:3501		Digested	
+src/states/game.lua:3501		Digested	Verdaut
 src/states/game.lua:3875		Level Complete	Level Geschafft
 src/states/game.lua:3916		Overshoot! +${amount} stars	Überschuss! +${amount} Sterne
 src/states/game.lua:3949		Level Coins	Level-Münzen
@@ -1403,7 +1403,7 @@ src/states/options.lua:427		sfx	soundeffekte
 src/states/options.lua:442		mute	stumm
 src/states/options.lua:450		display	anzeige
 src/states/options.lua:452		fullscreen	vollbild
-src/states/options.lua:453		borderless	
+src/states/options.lua:453		borderless	randlos
 src/states/options.lua:459		vsync	vsync
 src/states/options.lua:466		chromab	farb-\nverschiebung
 src/states/options.lua:475		scanlines	scanlines
@@ -1414,12 +1414,12 @@ src/states/options.lua:552		accessibility	barrierefreiheit
 src/states/options.lua:554		screenshake	bildschirm-\nwackeln
 src/states/options.lua:563		tips	tipps
 src/states/options.lua:570		cursor size	cursor größe
-src/states/options.lua:579		thick outline	
+src/states/options.lua:579		thick outline	dicke linien
 src/states/options.lua:587		fast animation	schnelle\nanimationen
-src/states/options.lua:594		slow computer	
+src/states/options.lua:594		slow computer	langsamer\ncomputer
 src/states/options.lua:601		scroll bgs	hintergrundscroll
-src/states/options.lua:608		hold buttons	
-src/states/options.lua:615		swap roll/score	
+src/states/options.lua:608		hold buttons	buttons gedrückt\nhalten
+src/states/options.lua:615		swap roll/score	werfen/werten tauschen
 src/states/options.lua:622		keybinds	tastenbelegung
 src/states/options.lua:632		press a key	drück eine taste
 src/states/options.lua:645		reset keybinds	tastenbelegung\nzurücksetzen
@@ -1492,13 +1492,13 @@ src/states/unlock.lua:220		only available in the full game <3	gibt's nur in der 
 src/states/unlock.lua:224		debug: 	debug:
 src/states/unlock.lua:244		playable character	spielbarer charakter
 src/states/unlock.lua:254		new depths	neue tiefen
-src/states/unlock.lua:358		${got}/${total} unlocked	
-src/states/unlock.lua:362		${percent}% complete	
-src/states/unlock.lua:384		+${count} more	
-src/states/unlock.lua:388		banned items	
-src/states/unlock.lua:391		nothing banned	
+src/states/unlock.lua:358		${got}/${total} unlocked	${got}/${total} freigeschaltet
+src/states/unlock.lua:362		${percent}% complete	${percent}% vollständig
+src/states/unlock.lua:384		+${count} more	+${count} mehr
+src/states/unlock.lua:388		banned items	verbannte items
+src/states/unlock.lua:391		nothing banned	nichts verbannt
 src/states/unlock.lua:596		feed	füttern
-src/states/unlock.lua:726		ban list	
+src/states/unlock.lua:726		ban list	bannliste
 src/states/unlock.lua:759		Customise	Anpassen
 src/states/unlock.lua:1125		Tape Worm	Bandwurm
 src/states/unlock.lua:1126		gold in, pink out	gold rein, pink raus
@@ -1522,10 +1522,10 @@ src/sync_scoreboards.lua:124		runs	runs
 src/sync_scoreboards.lua:148		luck	Glück
 src/sync_scoreboards.lua:187		999. you	999. du
 src/sync_scoreboards.lua:227 (+1 others)	dialogue	you	du
-src/ui/bans_panel.lua:89	ui	Active Unlocked	
-src/ui/bans_panel.lua:90	ui	Banned	
+src/ui/bans_panel.lua:89	ui	Active Unlocked	Aktiv
+src/ui/bans_panel.lua:90	ui	Banned	Verbannt
 src/ui/bans_panel.lua:198 (+2 others)		ban	verbannen
-src/ui/bans_panel.lua:198		unban	
+src/ui/bans_panel.lua:198		unban	entbannen
 src/ui/character_body.lua:324 (+2 others)	ui	LOCKED	GESPERRT
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	flush
 src/ui/combination_table.lua:51	ui	Combinations	Kombinationen
