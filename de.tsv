@@ -406,15 +406,15 @@ src/haunt.lua:46		call your friends	ruf deine freunde an
 src/haunt.lua:47		no no no no no	nein nein nein nein nein
 src/haunt.lua:48		why are you here	warum bist du hier
 src/haunt.lua:49		please wake up	bitte wach auf
-src/item_unlocks.lua:6		Basic Spells	Einfache\nZauber
+src/item_unlocks.lua:6		Basic Spells	Einfache Zauber
 src/item_unlocks.lua:7		beginner magic	magie für anfänger
-src/item_unlocks.lua:15		Basic Passives	Einfache\nGlücksbringer
+src/item_unlocks.lua:15		Basic Passives	Einfache Glücksbringer
 src/item_unlocks.lua:16		situational benefits	situationsabhängige vorteile
-src/item_unlocks.lua:24		Basic Combos	Einfache\nCombos
+src/item_unlocks.lua:24		Basic Combos	Einfache Combos
 src/item_unlocks.lua:25		upgrade your faves	deine lieblinge, noch besser
-src/item_unlocks.lua:33		Basic Snacks	Einfache\nSnacks
+src/item_unlocks.lua:33		Basic Snacks	Einfache Snacks
 src/item_unlocks.lua:34		tasty treats for hungry dice	leckereien für hungrige würfel
-src/item_unlocks.lua:42		Basic Quests	Einfache\nQuests
+src/item_unlocks.lua:42		Basic Quests	Einfache Quests
 src/item_unlocks.lua:53		Parenting	Elternzeit
 src/item_unlocks.lua:54		life comes at you fast	sie werden zu schnell erwachsen
 src/item_unlocks.lua:61		Hold	Halten
@@ -445,7 +445,7 @@ src/item_unlocks.lua:174		Momentum	Momentum
 src/item_unlocks.lua:175		chain combos forever	nach der combo ist vor der combo
 src/item_unlocks.lua:183		Workaholic	Workaholic
 src/item_unlocks.lua:184		put your power back to work	lass deine power für dich arbeiten
-src/item_unlocks.lua:193		Mind Expansion	Bewusstseins-\nerweiterung
+src/item_unlocks.lua:193		Mind Expansion	Bewusstseinserweiterung
 src/item_unlocks.lua:194		gigabrained complicated nonsense	überkomplizierter schwachsinn
 src/item_unlocks.lua:203		Actualisation	Verwirklichung
 src/item_unlocks.lua:204		get actualised	macht wirkbar wirklich
@@ -477,13 +477,13 @@ src/item_unlocks.lua:333		Shop Expansion	Shop-Erweiterung
 src/item_unlocks.lua:334		more items more good	mehr items mehr gut
 src/item_unlocks.lua:343		Mega Shop	Mega Shop
 src/item_unlocks.lua:344		more items more items more items	mehr items mehr items mehr items
-src/item_unlocks.lua:354		Basic Dice Effects	Einfache\nWürfel-Effekte
+src/item_unlocks.lua:354		Basic Dice Effects	Einfache Würfel-Effekte
 src/item_unlocks.lua:355		Side Effects found in every shop	Seiten-Effekte in jedem Shop käuflich
 src/item_unlocks.lua:365		More Funky Dice	Mehr Würfel
 src/item_unlocks.lua:366		Special Side Effects in shops!\nMult, Debust, Power and Cracked	Spezielle Seiten-Effekte im Shop!\nMulti, Debust, Power und Brüchig
 src/item_unlocks.lua:376		Even More Dice	Noch Mehr Würfel
 src/item_unlocks.lua:377		Special Side Effects in shops!\nSkip, Mirror, Hardy and Doom	Spezielle Seiten-Effekte im Shop!\nSkip, Spiegel, Zäh und Unheil
-src/item_unlocks.lua:389		Fish Trinkets	Fisch-\nGlücksbringer
+src/item_unlocks.lua:389		Fish Trinkets	Fischglücksbringer
 src/item_unlocks.lua:390		from the sea	unten im meer
 src/item_unlocks.lua:398		Sardine Magic	Sardinenmagie
 src/item_unlocks.lua:399		abracodabra	abrakarpfdabra
@@ -1418,7 +1418,7 @@ src/states/options.lua:579		thick outline	dicke linien
 src/states/options.lua:587		fast animation	schnelle\nanimationen
 src/states/options.lua:594		slow computer	langsamer\ncomputer
 src/states/options.lua:601		scroll bgs	hintergrundscroll
-src/states/options.lua:608		hold buttons	buttons gedrückt\nhalten
+src/states/options.lua:608		hold buttons	knöpfe gedrückt\nhalten
 src/states/options.lua:615		swap roll/score	werfen/werten tauschen
 src/states/options.lua:622		keybinds	tastenbelegung
 src/states/options.lua:632		press a key	drück eine taste
